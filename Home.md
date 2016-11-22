@@ -1,28 +1,28 @@
 Welcome to the base wiki!
-cdo&velecity
-dubbo-parent
-easyuistudy
-hessian-customer
-hessian-producer
-java8
-java8study
-jfinal_demo
-reflected
-scc-cache-1.0
-scc_sccutil
-spring-session
-spring_hibernate
-stu-flume
-stu-hbase
-stu-hive
-stu-maven
-stu-spring
-stu-storm
-stu-zookeeper
-sustainable-parent
-testbboss1
-testjs
-testjsondata
-testmongodb
-threadtest
-vdc_center
+* cdo&velecity
+* dubbo-parent
+* easyuistudy
+* hessian-customer
+* hessian-producer
+* java8
+* java8study
+* jfinal_demo
+* reflected
+* scc-cache-1.0
+* scc_sccutil
+* spring-session
+* spring_hibernate
+* stu-flume
+* stu-hbase
+* stu-hive
+* stu-maven
+* stu-spring
+* stu-storm
+* stu-zookeeper
+* sustainable-parent
+* testbboss1
+* testjs
+* testjsondata
+* testmongodb
+* threadtest
+* vdc_center
